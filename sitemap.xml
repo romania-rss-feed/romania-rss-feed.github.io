@@ -943,7 +943,7 @@
     <loc>https://romania-rss-feed.github.io/profiles/MF_M/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://romania-rss-feed.github.io/profiles/michelle_singleton/</loc>
@@ -955,7 +955,7 @@
     <loc>https://romania-rss-feed.github.io/profiles/mihai/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
-    <lastmod>2025-07-22</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://romania-rss-feed.github.io/profiles/Mopiro/</loc>
@@ -1512,6 +1512,6 @@
     <loc>https://romania-rss-feed.github.io/profiles/zuzizuzi/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
 </urlset>
