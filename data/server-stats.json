@@ -12,8 +12,8 @@
       },
       "stats": {
         "user_count": 140,
-        "status_count": 2844,
-        "domain_count": 10098
+        "status_count": 2846,
+        "domain_count": 10122
       },
       "thumbnail": "https://social.5th.ro/system/site_uploads/files/000/000/001/@1x/25c338cdf66d8208.png",
       "languages": [
@@ -95,8 +95,8 @@
         "header": "https://social.5th.ro/system/accounts/headers/115/678/699/565/308/367/original/689ffe822e0a486d.png",
         "header_static": "https://social.5th.ro/system/accounts/headers/115/678/699/565/308/367/original/689ffe822e0a486d.png",
         "header_description": "",
-        "followers_count": 84,
-        "following_count": 68,
+        "followers_count": 83,
+        "following_count": 67,
         "statuses_count": 14,
         "last_status_at": "2026-09-04",
         "hide_collections": false,
@@ -181,9 +181,9 @@
         "streaming_api": "wss://api.mstdn.ro"
       },
       "stats": {
-        "user_count": 254,
-        "status_count": 24005,
-        "domain_count": 29907
+        "user_count": 256,
+        "status_count": 24016,
+        "domain_count": 29921
       },
       "thumbnail": "https://mstdn.ro/system/site_uploads/files/000/000/002/@1x/4ee4634b0f3c8e13.png",
       "max_toot_chars": 10000,
@@ -347,8 +347,8 @@
       ]
     }
   },
-  "total_users": 394,
-  "total_statuses": 26849,
-  "total_domains": 40005,
+  "total_users": 396,
+  "total_statuses": 26862,
+  "total_domains": 40043,
   "version": "4.7.4"
 }
