@@ -184,7 +184,7 @@
     <loc>https://romania-rss-feed.github.io/profiles/ArtaConstructiilor/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://romania-rss-feed.github.io/profiles/aruwes/</loc>
@@ -374,7 +374,7 @@
     <loc>https://romania-rss-feed.github.io/profiles/clinic_sanatos/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://romania-rss-feed.github.io/profiles/cluj/</loc>
@@ -747,7 +747,7 @@
     <loc>https://romania-rss-feed.github.io/profiles/iFemeie/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://romania-rss-feed.github.io/profiles/Ikejute/</loc>
@@ -955,7 +955,7 @@
     <loc>https://romania-rss-feed.github.io/profiles/mihai/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://romania-rss-feed.github.io/profiles/Mopiro/</loc>
@@ -1278,7 +1278,7 @@
     <loc>https://romania-rss-feed.github.io/profiles/stiri_sociale/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://romania-rss-feed.github.io/profiles/Supavy/</loc>
@@ -1512,6 +1512,6 @@
     <loc>https://romania-rss-feed.github.io/profiles/zuzizuzi/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
 </urlset>
