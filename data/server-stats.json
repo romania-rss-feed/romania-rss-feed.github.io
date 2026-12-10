@@ -11,9 +11,9 @@
         "streaming_api": "wss://social.5th.ro"
       },
       "stats": {
-        "user_count": 145,
-        "status_count": 2991,
-        "domain_count": 10147
+        "user_count": 146,
+        "status_count": 2995,
+        "domain_count": 10158
       },
       "thumbnail": "https://social.5th.ro/system/site_uploads/files/000/000/001/@1x/25c338cdf66d8208.png",
       "languages": [
@@ -181,9 +181,9 @@
         "streaming_api": "wss://api.mstdn.ro"
       },
       "stats": {
-        "user_count": 260,
-        "status_count": 24067,
-        "domain_count": 29939
+        "user_count": 263,
+        "status_count": 24092,
+        "domain_count": 29943
       },
       "thumbnail": "https://mstdn.ro/system/site_uploads/files/000/000/002/@1x/4ee4634b0f3c8e13.png",
       "max_toot_chars": 10000,
@@ -347,8 +347,8 @@
       ]
     }
   },
-  "total_users": 405,
-  "total_statuses": 27058,
-  "total_domains": 40086,
+  "total_users": 409,
+  "total_statuses": 27087,
+  "total_domains": 40101,
   "version": "4.7.4"
 }
