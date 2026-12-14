@@ -82,7 +82,7 @@
     <loc>https://romania-rss-feed.github.io/profiles/afaceri/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://romania-rss-feed.github.io/profiles/afaceri_top/</loc>
@@ -184,7 +184,7 @@
     <loc>https://romania-rss-feed.github.io/profiles/ArtaConstructiilor/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://romania-rss-feed.github.io/profiles/aruwes/</loc>
@@ -268,7 +268,7 @@
     <loc>https://romania-rss-feed.github.io/profiles/BoardingPass/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://romania-rss-feed.github.io/profiles/bobelino/</loc>
@@ -529,7 +529,7 @@
     <loc>https://romania-rss-feed.github.io/profiles/efaq/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://romania-rss-feed.github.io/profiles/Egiqywy/</loc>
@@ -702,6 +702,12 @@
     <lastmod>2026-03-20</lastmod>
   </url>
   <url>
+    <loc>https://romania-rss-feed.github.io/profiles/iasi/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+    <lastmod>2026-10-31</lastmod>
+  </url>
+  <url>
     <loc>https://romania-rss-feed.github.io/profiles/Iasi/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
@@ -741,7 +747,7 @@
     <loc>https://romania-rss-feed.github.io/profiles/iFemeie/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://romania-rss-feed.github.io/profiles/Ikejute/</loc>
@@ -1248,7 +1254,7 @@
     <loc>https://romania-rss-feed.github.io/profiles/SolutiiConstructii/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://romania-rss-feed.github.io/profiles/Sotun/</loc>
@@ -1506,6 +1512,6 @@
     <loc>https://romania-rss-feed.github.io/profiles/zuzizuzi/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
 </urlset>
