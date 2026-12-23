@@ -12,8 +12,8 @@
       },
       "stats": {
         "user_count": 157,
-        "status_count": 3031,
-        "domain_count": 10248
+        "status_count": 3052,
+        "domain_count": 10255
       },
       "thumbnail": "https://social.5th.ro/system/site_uploads/files/000/000/001/@1x/25c338cdf66d8208.png",
       "languages": [
@@ -176,14 +176,14 @@
       "short_description": "A Mastodon server for Romanians, run by Romanians in Romania.",
       "description": "",
       "email": "team@mstdn.ro",
-      "version": "5.0.1+glitch",
+      "version": "5.0.4+glitch",
       "urls": {
         "streaming_api": "wss://api.mstdn.ro"
       },
       "stats": {
-        "user_count": 256,
-        "status_count": 24203,
-        "domain_count": 30006
+        "user_count": 244,
+        "status_count": 24219,
+        "domain_count": 30009
       },
       "thumbnail": "https://mstdn.ro/system/site_uploads/files/000/000/002/@1x/4ee4634b0f3c8e13.png",
       "max_toot_chars": 10000,
@@ -196,8 +196,8 @@
       "languages": [
         "ro"
       ],
-      "registrations": true,
-      "approval_required": true,
+      "registrations": false,
+      "approval_required": false,
       "invites_enabled": true,
       "configuration": {
         "accounts": {
@@ -344,8 +344,8 @@
       ]
     }
   },
-  "total_users": 413,
-  "total_statuses": 27234,
-  "total_domains": 40254,
+  "total_users": 401,
+  "total_statuses": 27271,
+  "total_domains": 40264,
   "version": "4.7.8"
 }
