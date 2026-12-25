@@ -12,8 +12,8 @@
       },
       "stats": {
         "user_count": 157,
-        "status_count": 3058,
-        "domain_count": 10260
+        "status_count": 3060,
+        "domain_count": 10268
       },
       "thumbnail": "https://social.5th.ro/system/site_uploads/files/000/000/001/@1x/25c338cdf66d8208.png",
       "languages": [
@@ -182,8 +182,8 @@
       },
       "stats": {
         "user_count": 244,
-        "status_count": 24229,
-        "domain_count": 30011
+        "status_count": 24248,
+        "domain_count": 30020
       },
       "thumbnail": "https://mstdn.ro/system/site_uploads/files/000/000/002/@1x/4ee4634b0f3c8e13.png",
       "max_toot_chars": 10000,
@@ -345,7 +345,7 @@
     }
   },
   "total_users": 401,
-  "total_statuses": 27287,
-  "total_domains": 40271,
+  "total_statuses": 27308,
+  "total_domains": 40288,
   "version": "4.7.8"
 }
